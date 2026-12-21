@@ -1,7 +1,7 @@
 ---
 layout: post
 title: A long announcement with details
-date: 2027-01 
+date: 2027-01-15 
 inline: true
 related_posts: false
 ---
