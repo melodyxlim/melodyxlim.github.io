@@ -20,14 +20,8 @@ nav_order: 2
 </div>
 
 <style>
-  .publications ol.bibliography > li[data-number] {
-    position: relative;
-    padding-left: 3rem;
-  }
-  .publications ol.bibliography > li[data-number]::before {
-    content: "[" attr(data-number) "]";
-    position: absolute;
-    left: 0;
+  .publications .title[data-number]::before {
+    content: "[" attr(data-number) "] ";
     color: var(--global-theme-color);
   }
 </style>
@@ -35,6 +29,9 @@ nav_order: 2
 <script>
   document.addEventListener("DOMContentLoaded", () => {
     const items = document.querySelectorAll(".publications ol.bibliography > li");
-    items.forEach((li, i) => li.setAttribute("data-number", items.length - i));
+    items.forEach((li, i) => {
+      const title = li.querySelector(".title");
+      if (title) title.setAttribute("data-number", items.length - i);
+    });
   });
 </script>
