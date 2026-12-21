@@ -398,16 +398,11 @@ ninja.data = [{
           description: "",
           section: "Books",handler: () => {
               window.location.href = "/books/the_godfather/";
-            },},{id: "news-a-long-announcement-with-details",
-          title: 'A long announcement with details',
-          description: "",
-          section: "News",handler: () => {
-              window.location.href = "/news/announcement_2/";
-            },},{id: "news-a-simple-inline-announcement-with-markdown-emoji-sparkles-smile",
-          title: 'A simple inline announcement with Markdown emoji! :sparkles: :smile:',
-          description: "",
-          section: "News",},{id: "news-our-paper-on-using-multistable-energy-landscapes-for-adaptive-microscopic-machines-was-accepted-for-publication",
+            },},{id: "news-our-paper-on-using-multistable-energy-landscapes-for-adaptive-microscopic-machines-was-accepted-for-publication",
           title: 'Our paper on using multistable energy landscapes for adaptive microscopic machines was accepted...',
+          description: "",
+          section: "News",},{id: "news-melody-starts-as-an-assistant-professor-at-university-of-amsterdam",
+          title: 'Melody starts as an Assistant Professor at University of Amsterdam.',
           description: "",
           section: "News",},{id: "projects-learning-the-governing-equations-of-acoustically-levitated-cube-clusters",
           title: 'Learning the governing equations of acoustically levitated cube clusters',
@@ -424,26 +419,11 @@ ninja.data = [{
           description: "",
           section: "Projects",handler: () => {
               window.location.href = "/projects/3_project/";
-            },},{id: "projects-acoustically-levitated-lock-and-key-grains",
-          title: 'Acoustically levitated lock and key grains',
-          description: "",
-          section: "Projects",handler: () => {
-              window.location.href = "/projects/4_project/";
-            },},{id: "projects-edges-control-clustering-in-levitated-granular-matter",
-          title: 'Edges control clustering in levitated granular matter',
-          description: "",
-          section: "Projects",handler: () => {
-              window.location.href = "/projects/5_project/";
             },},{id: "projects-multistable-energy-landscapes-for-adaptive-microscopic-machines",
           title: 'Multistable energy landscapes for adaptive microscopic machines',
           description: "",
           section: "Projects",handler: () => {
               window.location.href = "/projects/7_project/";
-            },},{id: "projects-cluster-formation-by-acoustic-forces-and-active-fluctuations-in-levitated-granular-matter",
-          title: 'Cluster formation by acoustic forces and active fluctuations in levitated granular matter',
-          description: "",
-          section: "Projects",handler: () => {
-              window.location.href = "/projects/8_project/";
             },},{id: "teachings-data-science-fundamentals",
           title: 'Data Science Fundamentals',
           description: "This course covers the foundational aspects of data science, including data collection, cleaning, analysis, and visualization. Students will learn practical skills for working with real-world datasets.",
@@ -466,35 +446,14 @@ ninja.data = [{
         title: 'email',
         section: 'Socials',
         handler: () => {
-          window.open("mailto:%79%6F%75@%65%78%61%6D%70%6C%65.%63%6F%6D", "_blank");
-        },
-      },{
-        id: 'social-inspire',
-        title: 'Inspire HEP',
-        section: 'Socials',
-        handler: () => {
-          window.open("https://inspirehep.net/authors/1010907", "_blank");
-        },
-      },{
-        id: 'social-rss',
-        title: 'RSS Feed',
-        section: 'Socials',
-        handler: () => {
-          window.open("/feed.xml", "_blank");
+          window.open("mailto:%6D.%78.%6C%69%6D@%75%76%61.%6E%6C", "_blank");
         },
       },{
         id: 'social-scholar',
         title: 'Google Scholar',
         section: 'Socials',
         handler: () => {
-          window.open("https://scholar.google.com/citations?user=qc6CJjYAAAAJ", "_blank");
-        },
-      },{
-        id: 'social-custom_social',
-        title: 'Custom_social',
-        section: 'Socials',
-        handler: () => {
-          window.open("https://www.alberteinstein.com/", "_blank");
+          window.open("https://scholar.google.com/citations?user=RGR3fQMAAAAJ", "_blank");
         },
       },{
       id: 'light-theme',
