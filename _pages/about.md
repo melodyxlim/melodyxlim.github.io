@@ -9,9 +9,9 @@ profile:
   image: prof_pic.jpg
   image_circular: false # crops the image to make it circular
   more_info: >
-    <p>526 Clark Hall</p>
-    <p>142 Sciences Drive</p>
-    <p>Ithaca, NY 14850</p>
+    <p>Postbus 94485</p>
+    <p>1090 GL Amsterdam</p>
+    <p>The Netherlands</p>
 
 selected_papers: true # includes a list of papers marked as "selected={true}"
 social: true # includes social icons at the bottom of the page
